@@ -3,68 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a0d">
-  <meta name="description" content="Privacy Policy for Currency Lab, the currency converter for iPhone and iPad.">
-  <title>Privacy Policy — Currency Lab</title>
+  <meta name="theme-color" content="#111317">
+  <meta name="description" content="Privacy Policy for Currency Lab: Exchange — currency converter for iPhone, iPhone Duo, iPad, and Apple Watch.">
+  <title>Privacy Policy — Currency Lab: Exchange</title>
   <link rel="icon" type="image/png" href="assets/currency-lab-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Currency Lab home">
-        <img src="assets/currency-lab-icon.png" width="42" height="42" alt="">
+        <img src="assets/currency-lab-icon.png" width="36" height="36" alt="">
         <span>Currency Lab</span>
       </a>
+
       <nav class="primary-nav" aria-label="Primary navigation">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#support">Support</a>
-        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="index.html#features" data-i18n="nav_features">Features</a>
+        <a href="index.html#ecosystem" data-i18n="nav_watch">Apple Watch</a>
+        <a href="index.html#support" data-i18n="nav_support">Support</a>
+        <a href="privacy.html" aria-current="page" data-i18n="nav_privacy">Privacy</a>
       </nav>
-      <a class="header-cta" href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">Get the app <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
-  <main id="main" class="legal-main container">
-    <div class="legal-intro">
-      <p class="eyebrow">CURRENCY LAB / PRIVACY</p>
-      <h1>Privacy, clearly.</h1>
-      <p>Currency Lab is designed to work without an account, advertising, or tracking. This policy explains what stays on your device and what happens when the app requests exchange rates.</p>
-      <div class="legal-meta">Effective September 18, 2026</div>
-    </div>
-    <div class="legal-layout">
-      <nav class="legal-toc" aria-label="On this page">
-        <a href="#data-collection">Data collection</a>
-        <a href="#local-preferences">Local preferences</a>
-        <a href="#exchange-rate-service">Exchange-rate service</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="legal-content">
-        <section id="data-collection">
-          <h2>Data collection</h2>
-          <p>Currency Lab does not collect, store, sell, or share personal data. The app does not use advertising, analytics, or cross-app tracking and does not require an account.</p>
-        </section>
-        <section id="local-preferences">
-          <h2>Local preferences</h2>
-          <p>Your selected base currency and favorite currencies are stored locally on your device using Apple system storage. These preferences are not sent to the developer.</p>
-        </section>
-        <section id="exchange-rate-service">
-          <h2>Exchange-rate service</h2>
-          <p>To provide exchange rates and historical series, the app sends currency codes and requested date ranges to the public Frankfurter API. These requests do not include your name, email address, contacts, precise location, or advertising identifiers. The external service may process standard network information required to answer an internet request.</p>
-        </section>
-        <section id="contact">
-          <h2>Contact</h2>
-          <p>For privacy questions, contact <a href="mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Privacy">rzazadeh@icloud.com</a>.</p>
-          <p><a href="index.html">← Back to Currency Lab</a></p>
-        </section>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <a class="header-cta" href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="nav_cta">Get the app</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </div>
+  </header>
+
+  <main id="main">
+    <section class="legal-hero">
+      <div class="container">
+        <div class="accent-dash" aria-hidden="true"></div>
+        <p class="eyebrow" data-i18n="legal_eyebrow">CURRENCY LAB: EXCHANGE / PRIVACY</p>
+        <h1 data-i18n="legal_title">Privacy, clearly.</h1>
+        <p data-i18n="legal_lead">Currency Lab: Exchange works without an account, advertising, or tracking across iPhone, iPhone Duo, iPad, and Apple Watch. This policy explains what stays on your device and what happens when rates are updated.</p>
+        <div class="legal-meta" data-i18n="legal_date">Effective December 7, 2026</div>
+      </div>
+    </section>
+
+    <section class="legal-sheet">
+      <div class="container legal-layout">
+        <nav class="legal-toc" aria-label="On this page">
+          <a href="#data-collection" data-i18n="toc_1">Data collection</a>
+          <a href="#local-preferences" data-i18n="toc_2">Local preferences</a>
+          <a href="#exchange-rate-service" data-i18n="toc_3">Exchange-rate service</a>
+          <a href="#contact" data-i18n="toc_4">Contact</a>
+        </nav>
+
+        <div class="legal-content">
+          <section id="data-collection">
+            <h2 data-i18n="s1_title">Data collection</h2>
+            <p data-i18n="s1_body">Currency Lab: Exchange does not collect, store, sell, or share personal data. The app uses no advertising, no third-party analytics, and no cross-app tracking, and does not require an account.</p>
+          </section>
+
+          <section id="local-preferences">
+            <h2 data-i18n="s2_title">Local preferences &amp; offline cache</h2>
+            <p data-i18n="s2_body">Your selected base currency, favorite currency list, order, and latest cached exchange rates are stored locally on your device using Apple system storage. None of this information is sent to the developer.</p>
+          </section>
+
+          <section id="exchange-rate-service">
+            <h2 data-i18n="s3_title">Exchange-rate service</h2>
+            <p data-i18n="s3_body">To fetch the latest reference exchange rates, the app requests live currency quotes from the public Frankfurter API. These requests do not include your name, email address, contacts, location, or advertising identifiers. The external service may process standard network metadata required to fulfill an internet request.</p>
+          </section>
+
+          <section id="contact">
+            <h2 data-i18n="s4_title">Contact</h2>
+            <p data-i18n="s4_body">For privacy questions, contact <a href="mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Privacy">rzazadeh@icloud.com</a>.</p>
+            <p><a href="index.html" data-i18n="back_home">← Back to Currency Lab</a></p>
+          </section>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <div><span class="footer-brand">Currency Lab</span><span class="footer-credit">© 2026 Orxan Rzazade</span></div>
-      <nav aria-label="Footer navigation"><a href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">App Store</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+      <nav aria-label="Footer navigation">
+        <a href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">App Store</a>
+        <a href="index.html#support" data-i18n="nav_support">Support</a>
+        <a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
+      </nav>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var dict = {
+        en: {
+          skip: "Skip to content",
+          nav_features: "Features",
+          nav_watch: "Apple Watch",
+          nav_support: "Support",
+          nav_privacy: "Privacy",
+          nav_cta: "Get the app",
+          legal_eyebrow: "CURRENCY LAB: EXCHANGE / PRIVACY",
+          legal_title: "Privacy, clearly.",
+          legal_lead: "Currency Lab: Exchange works without an account, advertising, or tracking across iPhone, iPhone Duo, iPad, and Apple Watch. This policy explains what stays on your device and what happens when rates are updated.",
+          legal_date: "Effective December 7, 2026",
+          toc_1: "Data collection",
+          toc_2: "Local preferences",
+          toc_3: "Exchange-rate service",
+          toc_4: "Contact",
+          s1_title: "Data collection",
+          s1_body: "Currency Lab: Exchange does not collect, store, sell, or share personal data. The app uses no advertising, no third-party analytics, and no cross-app tracking, and does not require an account.",
+          s2_title: "Local preferences & offline cache",
+          s2_body: "Your selected base currency, favorite currency list, order, and latest cached exchange rates are stored locally on your device using Apple system storage. None of this information is sent to the developer.",
+          s3_title: "Exchange-rate service",
+          s3_body: "To fetch the latest reference exchange rates, the app requests live currency quotes from the public Frankfurter API. These requests do not include your name, email address, contacts, location, or advertising identifiers. The external service may process standard network metadata required to fulfill an internet request.",
+          s4_title: "Contact",
+          s4_body: "For privacy questions, contact <a href=\"mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Privacy\">rzazadeh@icloud.com</a>.",
+          back_home: "← Back to Currency Lab",
+          footer_privacy: "Privacy Policy"
+        },
+        ru: {
+          skip: "Перейти к содержанию",
+          nav_features: "Возможности",
+          nav_watch: "Apple Watch",
+          nav_support: "Поддержка",
+          nav_privacy: "Приватность",
+          nav_cta: "Скачать",
+          legal_eyebrow: "CURRENCY LAB: EXCHANGE / ПРИВАТНОСТЬ",
+          legal_title: "Приватность без сложностей.",
+          legal_lead: "Currency Lab: Exchange работает без регистрации, рекламы и отслеживания на iPhone, iPhone Duo, iPad и Apple Watch. Здесь описано, что остаётся на вашем устройстве и как обновляются курсы.",
+          legal_date: "В силе с 7 декабря 2026 г.",
+          toc_1: "Сбор данных",
+          toc_2: "Локальные настройки",
+          toc_3: "Сервис курсов валют",
+          toc_4: "Контакты",
+          s1_title: "Сбор данных",
+          s1_body: "Currency Lab: Exchange не собирает, не хранит, не продаёт и не передаёт личные данные. В приложении нет рекламы, сторонней аналитики, межприложенческого трекинга и регистрации.",
+          s2_title: "Локальные настройки и офлайн-кэш",
+          s2_body: "Выбранная базовая валюта, список избранных валют, их порядок и последние загруженные курсы хранятся локально на вашем устройстве средствами системы Apple и не отправляются разработчику.",
+          s3_title: "Сервис курсов валют",
+          s3_body: "Для получения актуальных справочных курсов приложение отправляет запросы в публичный Frankfurter API. Запросы не содержат ваше имя, почту, контакты, геолокацию или рекламные идентификаторы. Внешний сервис может обрабатывать стандартные сетевые метаданные, необходимые для ответа на HTTP-запрос.",
+          s4_title: "Контакты",
+          s4_body: "По вопросам конфиденциальности пишите на <a href=\"mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Privacy\">rzazadeh@icloud.com</a>.",
+          back_home: "← Вернуться на главную",
+          footer_privacy: "Политика конфиденциальности"
+        }
+      };
+
+      var buttons = document.querySelectorAll(".lang-btn");
+      function applyLang(lang) {
+        var strings = dict[lang] || dict.en;
+        document.documentElement.lang = lang;
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+        });
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (strings[key]) {
+            el.innerHTML = strings[key];
+          }
+        });
+        try { localStorage.setItem("currencylab_lang", lang); } catch (e) {}
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.dataset.lang);
+        });
+      });
+
+      var saved = "en";
+      try { saved = localStorage.getItem("currencylab_lang") || "en"; } catch (e) {}
+      if (saved === "ru") applyLang("ru");
+    })();
+  </script>
 </body>
 </html>

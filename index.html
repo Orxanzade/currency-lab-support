@@ -3,130 +3,221 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a0d">
-  <meta name="description" content="Currency Lab is a focused currency converter for iPhone and iPad. Explore rates, charts and market movements, or get help from the developer.">
-  <title>Currency Lab — Currency conversion, clearly.</title>
+  <meta name="theme-color" content="#111317">
+  <meta name="description" content="Currency Lab: Exchange — fast, clutter-free currency converter for iPhone, iPhone Duo, iPad, and Apple Watch with 52 world currencies and offline rates.">
+  <title>Currency Lab: Exchange — Currency Converter for iPhone, iPad &amp; Apple Watch</title>
   <link rel="icon" type="image/png" href="assets/currency-lab-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Currency Lab home">
-        <img src="assets/currency-lab-icon.png" width="42" height="42" alt="">
+        <img src="assets/currency-lab-icon.png" width="36" height="36" alt="">
         <span>Currency Lab</span>
       </a>
+
       <nav class="primary-nav" aria-label="Primary navigation">
-        <a href="#features">Features</a>
-        <a href="#support">Support</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#ecosystem" data-i18n="nav_watch">Apple Watch</a>
+        <a href="#support" data-i18n="nav_support">Support</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
       </nav>
-      <a class="header-cta" href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">Get the app <span aria-hidden="true">↗</span></a>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <a class="header-cta" href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="nav_cta">Get the app</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> CURRENCY LAB FOR IPHONE &amp; IPAD</p>
-        <h1 id="hero-title">Currency conversion,<br><span>clearly.</span></h1>
-        <p class="hero-lead">The rates you need, the context behind them, and a calculator right where you need it. One focused place to make sense of money across borders.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">Download on the App Store <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="#support">Get support <span aria-hidden="true">↓</span></a>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="accent-dash" aria-hidden="true"></div>
+          <p class="eyebrow" data-i18n="hero_eyebrow">IPHONE · IPHONE DUO · IPAD · APPLE WATCH</p>
+          <h1 data-i18n="hero_title">Exchange rates, without the noise.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">Convert 52 world currencies simultaneously on one clean screen. Fine-tune amounts with the tactile ruler or Apple Watch Digital Crown, switch base currency in one tap, and stay ready offline.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="hero_cta_primary">Download on App Store</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" href="#support" data-i18n="hero_cta_secondary">Support &amp; FAQ</a>
+          </div>
         </div>
-        <p class="hero-note">Free to download · No account required · English &amp; Russian</p>
-      </div>
-      <div class="hero-visual" aria-label="Currency Lab on iPhone">
-        <div class="visual-glow" aria-hidden="true"></div>
-        <img src="assets/currency-lab-iphone-cutout.png" width="1080" height="1456" alt="Currency Lab on iPhone showing an amount, exchange-rate chart, and favorite currencies" fetchpriority="high">
+
+        <div class="hero-visual">
+          <img src="assets/hero-devices.png" width="1400" height="1040" alt="Currency Lab: Exchange on iPhone, iPhone Duo, and Apple Watch">
+        </div>
       </div>
     </section>
 
-    <div class="proof-strip" aria-label="App highlights">
+    <div class="proof-strip" aria-label="Highlights">
       <div class="container proof-inner">
-        <span><span class="proof-symbol" aria-hidden="true">↗</span> Latest available rates</span>
-        <span><span class="proof-symbol" aria-hidden="true">⌁</span> 1, 5 &amp; 30-day charts</span>
-        <span><span class="proof-symbol" aria-hidden="true">◎</span> Your currencies, your way</span>
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </span>
+          <span data-i18n="proof_1">52 world currencies</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="4"/><path d="M9 2h6"/><path d="M9 22h6"/></svg>
+          </span>
+          <span data-i18n="proof_2">Native Apple Watch app</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="m17 8 4 4-4 4"/><path d="m7 16-4-4 4-4"/></svg>
+          </span>
+          <span data-i18n="proof_3">1:X / X:1 instant toggle</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <span data-i18n="proof_4">Offline cache · No ads</span>
+        </div>
       </div>
     </div>
 
-    <section class="section container features" id="features" aria-labelledby="features-title">
-      <div class="section-heading">
-        <p class="eyebrow">MADE FOR EVERYDAY DECISIONS</p>
-        <h2 id="features-title">More than a number.</h2>
-        <p>Convert quickly, see what changed, and keep the currencies that matter close.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card">
-          <span class="feature-number">01 / CONVERT</span>
-          <div class="feature-icon" aria-hidden="true">↔</div>
-          <h3>Calculate as you convert.</h3>
-          <p>Enter an amount, choose your base currency, and use the built-in calculator without leaving the main screen.</p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">02 / EXPLORE</span>
-          <div class="feature-icon" aria-hidden="true">⌁</div>
-          <h3>See the bigger picture.</h3>
-          <p>Explore 1, 5, and 30-day charts, compare market movements, and look beyond a single exchange-rate quote.</p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">03 / PERSONALIZE</span>
-          <div class="feature-icon" aria-hidden="true">✳</div>
-          <h3>Keep your currencies close.</h3>
-          <p>Choose and reorder favorite currencies so the rates you check most are always easy to find.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="showcase container" aria-labelledby="showcase-title">
-      <div class="showcase-copy">
-        <p class="eyebrow">MARKET CONTEXT</p>
-        <h2 id="showcase-title">Spot the movement.<br>Understand the moment.</h2>
-        <p>Charts and a clear market overview make it easier to follow how currencies have moved over the selected period.</p>
-        <p class="source-note">Reference exchange rates and historical series are supplied by Frankfurter. Rates are informational and may differ from those offered by banks, card networks, or payment providers.</p>
-      </div>
-      <img src="assets/currency-lab-ipad-cutout.png" width="1086" height="1448" alt="Currency Lab on iPad showing a 30-day market chart and movement overview" loading="lazy">
-    </section>
-
-    <section class="section support container" id="support" aria-labelledby="support-title">
-      <div class="section-heading support-heading">
-        <div>
-          <p class="eyebrow">HERE TO HELP</p>
-          <h2 id="support-title">Support, without the runaround.</h2>
-          <p>Answers to the essentials. If something still is not right, reach the developer directly.</p>
+    <section class="light-sheet" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="features_eyebrow">SINGLE-SCREEN PRECISION</p>
+          <h2 id="features-title" data-i18n="features_title">Everything you need. On one screen.</h2>
+          <p data-i18n="features_sub">Built around speed and clarity — no extra tabs, no clutter, and zero distractions.</p>
         </div>
-        <a class="button button-secondary" href="mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Support">Email support <span aria-hidden="true">↗</span></a>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-meta">
+              <span class="feature-tag">01 / CONVERT</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7h12"/><path d="m16 3 4 4-4 4"/><path d="M16 17H4"/><path d="m8 13-4 4 4 4"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="f1_title">All favorite currencies at once</h3>
+            <p data-i18n="f1_desc">See every converted amount simultaneously. Tap any row to make it your base currency, or drag to reorder your list in place.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-meta">
+              <span class="feature-tag">02 / PRECISION</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M8 8v8"/><path d="M12 6v12"/><path d="M16 8v8"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="f2_title">Tactile ruler &amp; 1:X toggle</h3>
+            <p data-i18n="f2_desc">Glide across the precision ruler to adjust amounts smoothly, and switch between direct (1:X) and inverse (X:1) unit rates in one tap.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-meta">
+              <span class="feature-tag">03 / COVERAGE</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="f3_title">52 world currencies</h3>
+            <p data-i18n="f3_desc">Search instantly by name or currency code across USD, EUR, GBP, TRY, RUB, AZN, and dozens more global currencies.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-meta">
+              <span class="feature-tag">04 / OFFLINE</span>
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.2A4.5 4.5 0 0 0 17.5 8h-1.8A7 7 0 1 0 4 14.9"/><path d="M12 12v9"/><path d="m8 17 4 4 4-4"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="f4_title">Offline ready, zero tracking</h3>
+            <p data-i18n="f4_desc">Latest fetched reference rates stay cached locally so you can keep converting on flights or without mobile data.</p>
+          </article>
+        </div>
       </div>
-      <div class="faq-list">
-        <details>
-          <summary>How do I change the amount or currency?<span aria-hidden="true">+</span></summary>
-          <p>Tap the main amount to edit it or use the calculator. Tap a currency code to choose a different currency.</p>
-        </details>
-        <details>
-          <summary>How do I get the latest rates?<span aria-hidden="true">+</span></summary>
-          <p>Tap the refresh button at the top of the app. Currency Lab shows the latest available reference rates and their date; new rates may not be published every day.</p>
-        </details>
-        <details>
-          <summary>Where do the exchange rates come from?<span aria-hidden="true">+</span></summary>
-          <p>Rates and historical series come from the Frankfurter API. They are reference data, not a guaranteed rate for a transfer or card purchase.</p>
-        </details>
-        <details>
-          <summary>Does Currency Lab require an account?<span aria-hidden="true">+</span></summary>
-          <p>No. You can use the app without creating an account. Your currency preferences stay on your device. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
-        </details>
+    </section>
+
+    <section class="ecosystem-band" id="ecosystem" aria-labelledby="ecosystem-title">
+      <div class="container ecosystem-grid">
+        <div class="ecosystem-copy">
+          <p class="eyebrow" data-i18n="eco_eyebrow">EVERY APPLE SCREEN</p>
+          <h2 id="ecosystem-title" data-i18n="eco_title">Built for your wrist and big screens too.</h2>
+          <p data-i18n="eco_sub">The same Split-Polarity clarity extends natively to Apple Watch, iPhone Duo, and iPad.</p>
+          <ul class="ecosystem-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="eco_1">Apple Watch app with Digital Crown amount control, dark numeric keypad, and all 52 currencies.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="eco_2">iPhone Duo &amp; iPad split studio showing your currency list and numeric keypad side by side.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="eco_3">Informational reference rates updated live from the Frankfurter API.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="ecosystem-visual">
+          <img src="assets/watch-duo-showcase.png" width="1200" height="860" alt="Currency Lab on Apple Watch and iPhone Duo" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="support-band" id="support" aria-labelledby="support-title">
+      <div class="container">
+        <div class="support-heading">
+          <div>
+            <p class="eyebrow" data-i18n="sup_eyebrow">HERE TO HELP</p>
+            <h2 id="support-title" data-i18n="sup_title">Support, without the runaround.</h2>
+            <p data-i18n="sup_sub">Quick answers for iPhone, iPad, and Apple Watch. Need help? Write directly to the developer.</p>
+          </div>
+          <a class="button button-light-outline" href="mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Support">
+            <span data-i18n="sup_cta">Email support</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary><span data-i18n="faq1_q">How do I change the amount or switch base currency?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <p data-i18n="faq1_a">Tap the main amount to type a number, or slide along the ruler to adjust smoothly. Tap any currency row in the white sheet below to make it your base currency, or tap the base pill at the top to replace it.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq2_q">How does the Apple Watch app work?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <p data-i18n="faq2_a">Turn the Digital Crown on the main screen to adjust the amount, or tap the amount to open the built-in numeric keypad. Tap the base currency pill or "+ Add currency" to choose from all 52 supported currencies.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq3_q">Where do exchange rates come from and do they work offline?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <p data-i18n="faq3_a">Live reference rates come from the public Frankfurter API. The latest loaded rates are cached locally on your device so you can keep converting even without an internet connection. Rates are informational and may differ from bank or card rates.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq4_q">Does Currency Lab require an account or track my data?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <p data-i18n="faq4_a">No. There are no accounts, no ads, and no analytics. Your preferences stay on your device. Read our <a href="privacy.html">Privacy Policy</a> for details.</p>
+          </details>
+        </div>
       </div>
     </section>
 
     <section class="contact-band">
       <div class="container contact-inner">
         <div>
-          <p class="eyebrow">A DIRECT LINE</p>
-          <h2>Have a question or an idea?</h2>
-          <p>Bug reports, feedback, and support requests are welcome.</p>
+          <p class="eyebrow" data-i18n="con_eyebrow">A DIRECT LINE</p>
+          <h2 data-i18n="con_title">Have a question or an idea?</h2>
+          <p data-i18n="con_sub">Bug reports, feedback, and support requests are always welcome.</p>
         </div>
-        <a href="mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Feedback">rzazadeh@icloud.com <span aria-hidden="true">↗</span></a>
+        <a class="contact-link" href="mailto:rzazadeh@icloud.com?subject=Currency%20Lab%20Feedback">rzazadeh@icloud.com <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
@@ -134,8 +225,145 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div><span class="footer-brand">Currency Lab</span><span class="footer-credit">© 2026 Orxan Rzazade</span></div>
-      <nav aria-label="Footer navigation"><a href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">App Store</a><a href="#support">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+      <nav aria-label="Footer navigation">
+        <a href="https://apps.apple.com/app/id6812320622" target="_blank" rel="noopener noreferrer">App Store</a>
+        <a href="#support" data-i18n="nav_support">Support</a>
+        <a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
+      </nav>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var dict = {
+        en: {
+          skip: "Skip to content",
+          nav_features: "Features",
+          nav_watch: "Apple Watch",
+          nav_support: "Support",
+          nav_privacy: "Privacy",
+          nav_cta: "Get the app",
+          hero_eyebrow: "IPHONE · IPHONE DUO · IPAD · APPLE WATCH",
+          hero_title: "Exchange rates, without the noise.",
+          hero_lead: "Convert 52 world currencies simultaneously on one clean screen. Fine-tune amounts with the tactile ruler or Apple Watch Digital Crown, switch base currency in one tap, and stay ready offline.",
+          hero_cta_primary: "Download on App Store",
+          hero_cta_secondary: "Support & FAQ",
+          proof_1: "52 world currencies",
+          proof_2: "Native Apple Watch app",
+          proof_3: "1:X / X:1 instant toggle",
+          proof_4: "Offline cache · No ads",
+          features_eyebrow: "SINGLE-SCREEN PRECISION",
+          features_title: "Everything you need. On one screen.",
+          features_sub: "Built around speed and clarity — no extra tabs, no clutter, and zero distractions.",
+          f1_title: "All favorite currencies at once",
+          f1_desc: "See every converted amount simultaneously. Tap any row to make it your base currency, or drag to reorder your list in place.",
+          f2_title: "Tactile ruler & 1:X toggle",
+          f2_desc: "Glide across the precision ruler to adjust amounts smoothly, and switch between direct (1:X) and inverse (X:1) unit rates in one tap.",
+          f3_title: "52 world currencies",
+          f3_desc: "Search instantly by name or currency code across USD, EUR, GBP, TRY, RUB, AZN, and dozens more global currencies.",
+          f4_title: "Offline ready, zero tracking",
+          f4_desc: "Latest fetched reference rates stay cached locally so you can keep converting on flights or without mobile data.",
+          eco_eyebrow: "EVERY APPLE SCREEN",
+          eco_title: "Built for your wrist and big screens too.",
+          eco_sub: "The same Split-Polarity clarity extends natively to Apple Watch, iPhone Duo, and iPad.",
+          eco_1: "Apple Watch app with Digital Crown amount control, dark numeric keypad, and all 52 currencies.",
+          eco_2: "iPhone Duo & iPad split studio showing your currency list and numeric keypad side by side.",
+          eco_3: "Informational reference rates updated live from the Frankfurter API.",
+          sup_eyebrow: "HERE TO HELP",
+          sup_title: "Support, without the runaround.",
+          sup_sub: "Quick answers for iPhone, iPad, and Apple Watch. Need help? Write directly to the developer.",
+          sup_cta: "Email support",
+          faq1_q: "How do I change the amount or switch base currency?",
+          faq1_a: "Tap the main amount to type a number, or slide along the ruler to adjust smoothly. Tap any currency row in the white sheet below to make it your base currency, or tap the base pill at the top to replace it.",
+          faq2_q: "How does the Apple Watch app work?",
+          faq2_a: "Turn the Digital Crown on the main screen to adjust the amount, or tap the amount to open the built-in numeric keypad. Tap the base currency pill or \"+ Add currency\" to choose from all 52 supported currencies.",
+          faq3_q: "Where do exchange rates come from and do they work offline?",
+          faq3_a: "Live reference rates come from the public Frankfurter API. The latest loaded rates are cached locally on your device so you can keep converting even without an internet connection. Rates are informational and may differ from bank or card rates.",
+          faq4_q: "Does Currency Lab require an account or track my data?",
+          faq4_a: "No. There are no accounts, no ads, and no analytics. Your preferences stay on your device. Read our <a href=\"privacy.html\">Privacy Policy</a> for details.",
+          con_eyebrow: "A DIRECT LINE",
+          con_title: "Have a question or an idea?",
+          con_sub: "Bug reports, feedback, and support requests are always welcome.",
+          footer_privacy: "Privacy Policy"
+        },
+        ru: {
+          skip: "Перейти к содержанию",
+          nav_features: "Возможности",
+          nav_watch: "Apple Watch",
+          nav_support: "Поддержка",
+          nav_privacy: "Приватность",
+          nav_cta: "Скачать",
+          hero_eyebrow: "IPHONE · IPHONE DUO · IPAD · APPLE WATCH",
+          hero_title: "Курсы валют без лишнего.",
+          hero_lead: "Мгновенный пересчёт 52 мировых валют на одном чистом экране. Плавно меняйте сумму тактильной шкалой или колёсиком Digital Crown на Apple Watch, переключайте базовую валюту в одно касание и пользуйтесь офлайн.",
+          hero_cta_primary: "Загрузить в App Store",
+          hero_cta_secondary: "Поддержка и FAQ",
+          proof_1: "52 мировые валюты",
+          proof_2: "Приложение для Apple Watch",
+          proof_3: "Переключатель 1:X / X:1",
+          proof_4: "Офлайн-кэш · Без рекламы",
+          features_eyebrow: "ВСЁ НА ОДНОМ ЭКРАНЕ",
+          features_title: "Только главное. На одном экране.",
+          features_sub: "Создано ради скорости и ясности — без лишних вкладок, перегруженности и отвлекающих элементов.",
+          f1_title: "Все нужные валюты сразу",
+          f1_desc: "Смотрите все пересчитанные суммы одновременно. Нажмите на любую строку, чтобы сделать её базовой, или перетащите валюты в удобном порядке.",
+          f2_title: "Тактильная шкала и режим 1:X",
+          f2_desc: "Плавно настраивайте сумму движением по линейке и переключайте прямой (1:X) и обратный (X:1) курс в одно касание.",
+          f3_title: "52 мировые валюты",
+          f3_desc: "Мгновенный поиск по названию или коду — USD, EUR, GBP, TRY, RUB, AZN и десятки других валют мира.",
+          f4_title: "Работает офлайн, без слежки",
+          f4_desc: "Последние загруженные курсы сохраняются локально, чтобы вы могли считать суммы в перелёте или без мобильного интернета.",
+          eco_eyebrow: "НА КАЖДОМ УСТРОЙСТВЕ APPLE",
+          eco_title: "Удобно на запястье и на большом экране.",
+          eco_sub: "Та же чистая архитектура Split-Polarity работает на Apple Watch, iPhone Duo и iPad.",
+          eco_1: "Приложение для Apple Watch с управлением через Digital Crown, тёмной клавиатурой и всеми 52 валютами.",
+          eco_2: "Режим split-screen на iPhone Duo и iPad со списком валют и клавиатурой рядом.",
+          eco_3: "Информационные справочные курсы обновляются напрямую через Frankfurter API.",
+          sup_eyebrow: "ВСЕГДА НА СВЯЗИ",
+          sup_title: "Поддержка без лишних шагов.",
+          sup_sub: "Ответы по работе на iPhone, iPad и Apple Watch. Если нужна помощь — напишите разработчику напрямую.",
+          sup_cta: "Написать в поддержку",
+          faq1_q: "Как изменить сумму или сменить базовую валюту?",
+          faq1_a: "Нажмите на основную сумму для ввода с клавиатуры или проведите по шкале для плавной подстройки. Нажмите на любую валюту в светлом списке ниже, чтобы сделать её базовой, или выберите новую через кнопку вверху.",
+          faq2_q: "Как работает версия для Apple Watch?",
+          faq2_a: "Крутите колёсико Digital Crown на главном экране для изменения суммы или нажмите на число, чтобы открыть встроенную цифровую клавиатуру. Нажмите на пилюлю валюты или «+ Добавить валюту» для выбора из всех 52 валют.",
+          faq3_q: "Откуда берутся курсы и работает ли приложение без интернета?",
+          faq3_a: "Справочные курсы загружаются из публичного Frankfurter API. Последние полученные значения сохраняются на устройстве, поэтому пересчёт доступен и офлайн. Курсы носят информационный характер и могут отличаться от банковских.",
+          faq4_q: "Нужен ли аккаунт и собираются ли личные данные?",
+          faq4_a: "Нет. В приложении нет регистрации, рекламы и аналитики. Все настройки хранятся только на вашем устройстве. Подробнее — в <a href=\"privacy.html\">Политике конфиденциальности</a>.",
+          con_eyebrow: "ПРЯМАЯ СВЯЗЬ",
+          con_title: "Есть вопрос или предложение?",
+          con_sub: "Будем рады отзывам, идеям и сообщениям об ошибках.",
+          footer_privacy: "Политика конфиденциальности"
+        }
+      };
+
+      var buttons = document.querySelectorAll(".lang-btn");
+      function applyLang(lang) {
+        var strings = dict[lang] || dict.en;
+        document.documentElement.lang = lang;
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+        });
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (strings[key]) {
+            el.innerHTML = strings[key];
+          }
+        });
+        try { localStorage.setItem("currencylab_lang", lang); } catch (e) {}
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.dataset.lang);
+        });
+      });
+
+      var saved = "en";
+      try { saved = localStorage.getItem("currencylab_lang") || "en"; } catch (e) {}
+      if (saved === "ru") applyLang("ru");
+    })();
+  </script>
 </body>
 </html>
